@@ -11,7 +11,7 @@ An unsupervised learning pipeline for customer segmentation using PCA-based dime
 
 ## Dataset
 
-![Dataset Head](dataset_head.png)
+![Dataset Head](Screenshots/dataset_head.png)
 
 | Property | Detail |
 |---|---|
@@ -60,7 +60,7 @@ Raw TSV
 
 ### Null Value Check
 
-![Null Values](null_values.png)
+![Null Values](Screenshots/null_values.png)
 
 > Only `Income` had 24 missing values — filled with median.
 
@@ -81,7 +81,7 @@ Engineered features added before scaling:
 
 ### PCA — Dimensionality Reduction
 
-![PCA Variance](pca_variance.png)
+![PCA Variance](Screenshots/pca_variance.png)
 
 | Component | Explained Variance |
 |---|---|
@@ -90,19 +90,19 @@ Engineered features added before scaling:
 | PC3 | 6.78% |
 | **Total** | **44.11%** |
 
-![PCA Head](pca_head.png)
+![PCA Head](Screenshots/pca_head.png)
 
 ---
 
 ### Elbow Method
 
-![Elbow Method](elbow_method.png)
+![Elbow Method](Screenshots/elbow_method.png)
 
 ---
 
 ### Silhouette Scores
 
-![Silhouette Scores](silhouette_scores.png)
+![Silhouette Scores](Screenshots/silhouette_scores.png)
 
 | K | Silhouette Score |
 |---|---|
@@ -122,7 +122,7 @@ Engineered features added before scaling:
 
 ### Cluster Scatter Plot (PCA Space)
 
-![Cluster Scatter](cluster_scatter.png)
+![Cluster Scatter](Screenshots/cluster_scatter.png)
 
 ---
 
@@ -130,13 +130,13 @@ Engineered features added before scaling:
 
 ### Cluster Summary
 
-![Cluster Summary](cluster_summary.png)
+![Cluster Summary](Screenshots/cluster_summary.png)
 
 ---
 
 ### Customer Personas
 
-![Customer Personas](customer_personas.png)
+![Customer Personas](Screenshots/customer_personas.png)
 
 | Cluster | Persona | Avg Income | Avg Age | Avg Spending | Avg Purchases |
 |---|---|---|---|---|---|
@@ -160,15 +160,15 @@ Engineered features added before scaling:
 DecodeLabs_Project_3/
 ├── DecodeLabs_project_3.ipynb
 ├── marketing_campaign.xls
-├── dataset_head.png
-├── null_values.png
-├── pca_variance.png
-├── pca_head.png
-├── elbow_method.png
-├── silhouette_scores.png
-├── cluster_scatter.png
-├── cluster_summary.png
-├── customer_personas.png
+├── Screenshots/dataset_head.png
+├── Screenshots/null_values.png
+├── Screenshots/pca_variance.png
+├── Screenshots/pca_head.png
+├── Screenshots/elbow_method.png
+├── Screenshots/silhouette_scores.png
+├── Screenshots/cluster_scatter.png
+├── Screenshots/cluster_summary.png
+├── Screenshots/customer_personas.png
 └── README.md
 ```
 
@@ -177,4 +177,5 @@ DecodeLabs_Project_3/
 ## Author
 
 **Rehan Ishfaq		imchrehan@gmail.com**
+# decodelabs_task3_customer_segmentation_analysis
 # decodelabs_task3_customer_segmentation_analysis
